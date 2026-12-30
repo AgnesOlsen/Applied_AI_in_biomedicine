@@ -1,0 +1,45 @@
+{
+  "in_channels": 5,
+  "use_mask": true,
+  "mean_best_fold_auc": 0.6124187926248694,
+  "oof_auc": 0.5902194120069909,
+  "oof_bal_acc": 0.5554151684830404,
+  "folds": [
+    {
+      "fold": 1,
+      "best_epoch": 10,
+      "best_val_auc": 0.63213589529379,
+      "best_val_bal_acc": 0.6131996658312449,
+      "checkpoint": "results/mgmt_3dcnn_mask_fold1.pt"
+    },
+    {
+      "fold": 2,
+      "best_epoch": 3,
+      "best_val_auc": 0.5959399332591768,
+      "best_val_bal_acc": 0.510845383759733,
+      "checkpoint": "results/mgmt_3dcnn_mask_fold2.pt"
+    },
+    {
+      "fold": 3,
+      "best_epoch": 8,
+      "best_val_auc": 0.6240601503759399,
+      "best_val_bal_acc": 0.5923141186299081,
+      "checkpoint": "results/mgmt_3dcnn_mask_fold3.pt"
+    },
+    {
+      "fold": 4,
+      "best_epoch": 5,
+      "best_val_auc": 0.6081757508342602,
+      "best_val_bal_acc": 0.5183537263626251,
+      "checkpoint": "results/mgmt_3dcnn_mask_fold4.pt"
+    },
+    {
+      "fold": 5,
+      "best_epoch": 13,
+      "best_val_auc": 0.6017822333611808,
+      "best_val_bal_acc": 0.5522138680033417,
+      "checkpoint": "results/mgmt_3dcnn_mask_fold5.pt"
+    }
+  ],
+  "oof_csv": "results/mgmt_3dcnn_mask_oof.csv"
+}
